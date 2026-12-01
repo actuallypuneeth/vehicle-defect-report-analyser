@@ -16,8 +16,8 @@ How it will work:
 
 Plan:
 [x] Set up the repo and plan
-[x] Steps 1–2: download and clean one model year of complaints
-[x] Step 3: SQLite database and first queries
+[ ] Steps 1–2: download and clean one model year of complaints
+[ ] Step 3: SQLite database and first queries
 [ ] Step 4: charts of the most-reported components and trends
 [ ] Steps 5–6: text classifier and error analysis
 [ ] Write-up of findings
